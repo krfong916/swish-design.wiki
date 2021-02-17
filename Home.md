@@ -27,13 +27,17 @@ Our goal is for minimum viability. We need to do the basics, and do them well.
 
 ### v2.0
 Our goal is about visibility and gaining support across open-source design community.
-- Create twitter account with hook for releases
-- Codesandbox tutorials demonstrating the uses of our design system
 
-- Timeline
-- Table (see AutoDesk's HIG)
-- Calendar
-- Tabs
+- Host tutorials on playgrounds demonstrating use cases
+- Create media accounts with hook for releases
+
+- Components:
+  - Timeline
+  - Table (see AutoDesk's HIG)
+  - Calendar
+  - Tabs
+  - Toasters
+  - Modals
 
 ### Sources of inspiration
 - Antd
